@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký lịch khám</title>
+    <link rel="stylesheet" href="./baithuchanh.css">
+</head>
+
+<body>
+    <h1>Đăng ký lịch khám</h1>
+    <p class="linkweb">
+        <a href="baithuchanh.html">Trang chủ</a>
+        <a href="dichvu.html">Dịch vụ</a>
+        <a href="dangkilichkham.html">Đăng kí lịch khám</a>
+    </p>
+    <br />
+    <form action="">
+        <label for="fullName">Họ và tên</label>
+        <br />
+        <input type="name" name="fullName" placeholder="Nhập họ tên">
+        <br />
+        <label for="mail">Email</label>
+        <br />
+        <input type="email" name="mail" placeholder="example@gmail.com">
+        <br />
+        <label for="phoneNumber">Số điện thoại</label>
+        <br />
+        <input type="tel" name="phoneNumber">
+        <br />
+        <label for="service">Chọn dịch vụ</label>
+        <br />
+        <select name="service">
+            <option value="dv1">Khám răng tổng quát</option>
+            <option value="dv2">Lấy cao răng</option>
+            <option value="dv3">Tẩy trắng răng</option>
+            <option value="dv4">Niềng răng</option>
+        </select>
+        <br />
+        <label for="date">Ngày khám</label>
+        <br />
+        <input type="date" name="date">
+        <br />
+        <div>
+            <label>Ghi chú thêm</label>
+            <br/>
+            <textarea placeholder="Yêu cầu thêm..."></textarea>
+        </div>
+        <button type="submit">Gửi đăng ký</button>
+    </form>
+    <p class="cuoi">&copy; 2026 Nha Khoa Chăm Sóc Nụ Cười Việt
+        <br />
+        Địa chỉ: 123 Đường Nụ Cười - Hotline: 0900 000 000
+    </p>
+</body>
+
+</html>

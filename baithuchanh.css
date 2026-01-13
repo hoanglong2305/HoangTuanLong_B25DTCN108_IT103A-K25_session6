@@ -1,0 +1,67 @@
+body{
+    background-color: rgb(240, 249, 255);
+    font-family: 'Times New Roman', Times, serif;
+}
+h1{
+    background-color: rgb(202, 250, 240);
+    color: rgb(15, 117, 109);
+    text-align: center;
+}
+.linkweb{
+    background-color: rgb(224, 243, 255);
+    font-weight: 900;
+    text-align: center;
+    color: rgb(3, 106, 161);
+}
+a:hover{
+    background-color: #0789ca;
+    color: white;
+}
+.anh{
+    text-align: center;
+}
+.gioithieu{
+    background-color: white;
+}
+.dichvu{
+    background-color: white;
+}
+li:hover{
+    background-color: rgb(219, 235, 255);
+}
+.cuoi{
+    color: white;
+    background-color: rgb(15, 117, 109);
+    text-align: center;
+}
+h2{
+    color: rgb(21, 95, 117);
+}
+th{
+    background-color: rgb(187, 229, 252);
+    color: rgb(7, 89, 133);
+}
+td{
+    background-color: rgb(247, 250, 252);
+}
+tr:hover td{
+    background-color: rgb(224, 243, 255);
+}
+
+form{
+    background-color: rgb(247, 250, 252);
+    text-align: center;
+    scale: initial;
+    font-weight: 800;
+    color: rgb(19, 79, 75);
+}
+form input:checked{
+    background-color: rgb(202, 250, 240);
+}
+button{
+    background-color: rgb(13, 166, 166);
+    color: rgb(255, 255, 255);
+}
+button:hover{
+    background-color: rgb(15, 117, 109);
+}
